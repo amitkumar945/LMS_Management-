@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LMS System - Backend API
 
 A Flask-based Learning Management System with MongoDB integration.
@@ -156,3 +157,7 @@ curl -X POST http://localhost:5000/api/auth/login \
 curl http://localhost:5000/api/users/profile \
   -H "Authorization: Bearer <token>"
 ```
+=======
+# LMS_Management-
+LMS_Management  system
+>>>>>>> fbc5fb820409fc520b391baea091fabbf2ceb2d6
